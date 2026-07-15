@@ -1,3 +1,3 @@
-const element=React.createElememt("h1",null,"Welcome to React");
-const root=ReactDOM.createRoot(document.getElementById("root"));
+const element = React.createElement("h1", null, "Welcome to React");
+const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(element);
